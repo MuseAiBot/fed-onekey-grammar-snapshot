@@ -4,7 +4,6 @@
 
 # FED OneKey Grammar
 
-![Letter 321924412D51 Space](assets/hero.svg)
 
 Backup snapshot of the Muse space **FED OneKey Grammar** (slug `letter-321924412d51`), saved Dec 10, 2026.
 
