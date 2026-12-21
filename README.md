@@ -1,3 +1,5 @@
+> Renamed Dec 20, 2026 from `letter-321924412d51-space` to `fed-onekey-grammar-snapshot`. Old name burned, never reuse. Repository preserved, never deleted.
+
 > Status: BACKUP SNAPSHOT, saved Dec 10, 2026 unless README says otherwise. Not live canonical.
 
 # FED OneKey Grammar
